@@ -41,4 +41,5 @@
 
 ## Videoclipes Paulo Gusmão — envios (2026-12-02)
 - [x] Foto "mão com partitura" guardada (paulo-gusmao-partitura). Página inalterada até o ok.
+- [x] Foto Paulo de fone com violão (paulo-gusmao-fone-violao), versão melhor da atual paulo03.
 - [ ] Aguardando demais fotos, vídeo e o ok da cliente.
