@@ -1032,7 +1032,7 @@
   /* 4 primeiras em duas colunas (2 fileiras), as 4 últimas lado a lado na fileira final */
   /* Modelo: 8 fotos do mesmo tamanho, 2 colunas x 4 fileiras */
   .live-photo {
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 16 / 9;
   }
 
   .live-photo img {
@@ -1189,7 +1189,7 @@
     .live-photo:nth-child(-n + 4),
     .live-photo:nth-child(n + 5) {
       grid-column: auto;
-      aspect-ratio: 3 / 2;
+      aspect-ratio: 16 / 9;
     }
   }
 

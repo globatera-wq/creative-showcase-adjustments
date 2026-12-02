@@ -34,3 +34,7 @@
 - [x] 5 fotos colocadas (legendas reais pendentes).
 - [x] Ordem das fotos ajustada ao modelo: esq. cima = editora nos monitores, esq. baixo = rodas de cor, centro = editora na mesa, dir. cima = telas de correção de cor, dir. baixo = editora (foto escura). Borda tracejada dos quadros removida.
 - [x] Vídeo do Live & Show: não subir (decisão da cliente).
+
+## Live & Show — modelo da cliente (2026-12-02)
+- [x] 8 fotos iguais (16:9), 2 colunas x 4 fileiras, na ordem do modelo.
+- [ ] Faltam 2 fotos do modelo: os dois músicos de perto com violão (1ª) e o homem careca com violão (4ª); hoje no lugar estão a foto ampla do estúdio e outra da Zélia.

@@ -145,11 +145,11 @@ const editList = [
 const liveShow: { src: string | null; cap: string }[] = [
   { src: liveEstudio01.url, cap: "Gravação em estúdio com os músicos" },
   { src: liveZelia04.url, cap: "Zélia Duncan ao microfone, no estúdio" },
-  { src: liveZelia01.url, cap: "Zélia Duncan em close ao microfone" },
+  { src: liveZelia01.url, cap: "Zélia Duncan sorrindo no estúdio" },
   { src: liveZelia05.url, cap: "Zélia Duncan interpretando no estúdio" },
   { src: liveBadi02.url, cap: "Badi Assad em close ao microfone" },
-  { src: liveBadi01.url, cap: "Badi Assad ao vivo, plano médio" },
-  { src: liveBadi05.url, cap: "Badi Assad ao vivo, plano lateral" },
+  { src: liveBadi01.url, cap: "Badi Assad ao vivo, com o violão" },
+  { src: liveBadi05.url, cap: "Badi Assad ao vivo, com o músico ao fundo" },
   { src: liveBadi03.url, cap: "Badi Assad com a banda, plano aberto" },
 ];
 
