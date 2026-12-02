@@ -38,3 +38,7 @@
 ## Live & Show — modelo da cliente (2026-12-02)
 - [x] 8 fotos iguais (16:9), 2 colunas x 4 fileiras, na ordem do modelo.
 - [ ] Faltam 2 fotos do modelo: os dois músicos de perto com violão (1ª) e o homem careca com violão (4ª); hoje no lugar estão a foto ampla do estúdio e outra da Zélia.
+
+## Videoclipes Paulo Gusmão — envios (2026-12-02)
+- [x] Foto "mão com partitura" guardada (paulo-gusmao-partitura). Página inalterada até o ok.
+- [ ] Aguardando demais fotos, vídeo e o ok da cliente.
