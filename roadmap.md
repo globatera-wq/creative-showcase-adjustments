@@ -47,3 +47,7 @@
 - [ ] Vídeo do Paulo Gusmão ainda não enviado.
 - [ ] Painel vertical: falta a foto do Paulo de perfil na janela (hoje mostra a flautista).
 - [x] Foto colorida do Paulo Gusmão (a mesma já guardada como paulo-gusmao-violao-estudio) agora aparece em cor no quadro inferior direito; as outras 3 continuam em preto e branco.
+
+## Videoclipes — fotos do Zé (2026-12-04)
+- [x] Primeira foto recebida e guardada como `videoclipe-ze-01.png.asset.json` (homem de barba, óculos e fones tocando violão no estúdio, em cor); sem cópia exata entre os 53 arquivos já guardados. Página Videoclipes mantida inalterada.
+- [ ] Aguardar as demais fotos e o ok da cliente para montar a página.
