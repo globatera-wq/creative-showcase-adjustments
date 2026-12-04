@@ -1117,6 +1117,9 @@
     object-fit: cover;
     filter: grayscale(1);
   }
+  .videoclipe-photo.is-color img {
+    filter: none;
+  }
   .videoclipe-photo.pending {
     display: flex;
     align-items: center;

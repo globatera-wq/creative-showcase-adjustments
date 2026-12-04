@@ -532,7 +532,7 @@ function Index() {
                   <div className="videoclipe-photo">
                     <img src={pauloPartitura.src} alt={pauloPartitura.cap} loading="lazy" />
                   </div>
-                  <div className="videoclipe-photo">
+                  <div className="videoclipe-photo is-color">
                     <img src={pgEstudio.url} alt="Paulo Gusmão tocando violão no estúdio" loading="lazy" />
                   </div>
                 </div>

@@ -46,3 +46,4 @@
 - [x] Grade 2x2 igual ao modelo: perfil ao teclado, partitura, fone com violão, colorida no estúdio; painel vertical com o perfil na janela.
 - [ ] Vídeo do Paulo Gusmão ainda não enviado.
 - [ ] Painel vertical: falta a foto do Paulo de perfil na janela (hoje mostra a flautista).
+- [x] Foto colorida do Paulo Gusmão (a mesma já guardada como paulo-gusmao-violao-estudio) agora aparece em cor no quadro inferior direito; as outras 3 continuam em preto e branco.
