@@ -43,4 +43,6 @@
 - [x] Foto "mão com partitura" guardada (paulo-gusmao-partitura). Página inalterada até o ok.
 - [x] Foto Paulo de fone com violão (paulo-gusmao-fone-violao), versão melhor da atual paulo03.
 - [x] Foto Paulo colorida tocando violão no estúdio (paulo-gusmao-violao-estudio).
-- [ ] Aguardando demais fotos, vídeo e o ok da cliente.
+- [x] Grade 2x2 igual ao modelo: perfil ao teclado, partitura, fone com violão, colorida no estúdio; painel vertical com o perfil na janela.
+- [ ] Vídeo do Paulo Gusmão ainda não enviado.
+- [ ] Painel vertical: falta a foto do Paulo de perfil na janela (hoje mostra a flautista).

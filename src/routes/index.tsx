@@ -31,6 +31,9 @@ import retrato from "@/assets/retrato.jpg.asset.json";
 import paulo01 from "@/assets/paulo01.jpg.asset.json";
 import paulo02 from "@/assets/paulo02.jpg.asset.json";
 import paulo03 from "@/assets/paulo03.jpg.asset.json";
+import pgPartitura from "@/assets/paulo-gusmao-partitura.png.asset.json";
+import pgFone from "@/assets/paulo-gusmao-fone-violao.png.asset.json";
+import pgEstudio from "@/assets/paulo-gusmao-violao-estudio.png.asset.json";
 import pauloVertical from "@/assets/paulo-vertical.jpg.asset.json";
 import vid0 from "@/assets/vid0.mp4.asset.json";
 import liveBadi01 from "@/assets/live-show-badi-01.png.asset.json";
@@ -521,16 +524,16 @@ function Index() {
                 </div>
                 <div className="videoclipe-photo-grid">
                   <div className="videoclipe-photo">
-                    <img src={pauloPerfil.src} alt={pauloPerfil.cap} loading="lazy" />
+                    <img src={pgFone.url} alt="Paulo Gusmão de fone, ao violão e teclado" loading="lazy" />
                   </div>
-                  <div className="videoclipe-photo pending">
-                    <span>Foto pendente — mão com partitura</span>
+                  <div className="videoclipe-photo">
+                    <img src={pgPartitura.url} alt="Mão segurando a partitura" loading="lazy" />
                   </div>
                   <div className="videoclipe-photo">
                     <img src={pauloPartitura.src} alt={pauloPartitura.cap} loading="lazy" />
                   </div>
                   <div className="videoclipe-photo">
-                    <img src={pauloFone.src} alt={pauloFone.cap} loading="lazy" />
+                    <img src={pgEstudio.url} alt="Paulo Gusmão tocando violão no estúdio" loading="lazy" />
                   </div>
                 </div>
               </div>
@@ -541,7 +544,6 @@ function Index() {
                   loading="lazy"
                   style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
                 />
-                <div className="videoclipe-note">Vídeo vertical · arquivo separado (video-gusmao.mp4)</div>
               </div>
             </div>
 
