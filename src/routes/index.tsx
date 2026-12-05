@@ -1,5 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
+import { Button } from "@/components/ui/button";
+import { bastidores } from "@/lib/bastidores";
 
 import ed04 from "@/assets/edicao-04.jpg.asset.json";
 import edNova01 from "@/assets/edicao-nova-01.jpg.asset.json";
@@ -79,29 +81,6 @@ export const Route = createFileRoute("/")({
   }),
   component: Index,
 });
-
-const bastidores: { src: string; cap: string }[][] = [
-  [
-    { src: img00.url, cap: "Filmagem ao vivo · Sala de concerto" },
-    { src: img01.url, cap: "Monitoramento de imagem" },
-    { src: img08.url, cap: "Luz cênica em cena" },
-  ],
-  [
-    { src: img02.url, cap: "Captação de detalhe" },
-    { src: img03.url, cap: "Captação · Instrumentos" },
-    { src: img09.url, cap: "Cobertura de palco" },
-  ],
-  [
-    { src: img04.url, cap: "No set, câmera em mãos" },
-    { src: img05.url, cap: "Direção de fotografia" },
-    { src: img10.url, cap: "Enquadramento de detalhe" },
-  ],
-  [
-    { src: img07.url, cap: "Atrás das câmeras" },
-    { src: img11.url, cap: "Setup e ajuste de câmera" },
-    { src: img06.url, cap: "Preparação em sala escura" },
-  ],
-];
 
 const discoTop: { src: string; cap: string }[] = [
   { src: gm00.url, cap: "Gabriela Machado — flauta transversal" },
@@ -407,25 +386,21 @@ function Index() {
               </p>
             </div>
           </div>
-          <div className="parallax-gallery reveal">
-            <div className="pg-track">
-              {bastidores.map((col, i) => (
-                <div className={`pg-col ${i % 2 === 0 ? "pg-col-up" : "pg-col-down"}`} key={i}>
-                  {[...col, ...col].map((item, j) => (
-                    <div
-                      className="pg-item"
-                      key={j}
-                      style={{ backgroundImage: `url('${item.src}')` }}
-                      onClick={() => setLightbox(item.src)}
-                    >
-                      <div className="g-cap">{item.cap}</div>
-                    </div>
-                  ))}
-                </div>
+          <div className="wrap">
+            <div className="bastidores-grid reveal">
+              {bastidores.map((item) => (
+                <figure className={`bastidores-item${item.type === "video" ? " bastidores-video" : ""}`} key={item.src}>
+                  {item.type === "video" ? (
+                    <video src={item.src} poster={item.poster} controls playsInline preload="metadata" aria-label={item.cap} />
+                  ) : (
+                    <Button variant="ghost" className="bastidores-photo block h-auto w-full aspect-[4/3] overflow-hidden rounded-none p-0" onClick={() => setLightbox(item.src)} aria-label={`Ampliar: ${item.cap}`}>
+                      <img src={item.src} alt={item.cap} loading="lazy" />
+                    </Button>
+                  )}
+                  <figcaption>{item.cap}</figcaption>
+                </figure>
               ))}
             </div>
-            <div className="pg-fade pg-fade-top" />
-            <div className="pg-fade pg-fade-bottom" />
           </div>
         </section>
 

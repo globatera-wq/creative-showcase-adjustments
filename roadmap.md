@@ -1,3 +1,8 @@
+## Bastidores e HTML final (2026-12-05)
+- [x] Mesclar as seis fotos recebidas e o vídeo completo com registros variados, sem clones repetidos.
+- [x] Conferir fotos, reprodução do vídeo, ampliação e distribuição no computador e no celular; remover também dois registros antigos muito semelhantes.
+- [x] Entregar HTML único atualizado com 41 fotos e dois vídeos embutidos, testado sem internet, incluindo menus, ampliação e reprodução dos vídeos.
+
 ## Live & Show — fotos Zélia Duncan (2026-11-19)
 - [x] Fotos recebidas, duplicatas conferidas e página atualizada após o ok da cliente: mosaico com estúdio + as 3 fotos da Zélia Duncan em cima e as 4 fotos da Badi Assad embaixo, sem repetições; desktop e mobile conferidos.
 - [x] Primeira foto (`Zelia_Duncan1.png`) guardada como `live-show-zelia-01.png.asset.json`; não é duplicata dos envios anteriores. Página Live & Show mantida inalterada.

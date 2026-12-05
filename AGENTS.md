@@ -10,3 +10,4 @@
 <!-- LOVABLE:END -->
 
 - Keep the studio-freelance Videoclipes gallery separate from the Paulo Gusmão project, with the menu anchor on the gallery, so additions preserve the existing artist project and video.
+- Keep the behind-the-scenes media in a typed, unique-item catalog and render it without looping clones, so photos and playable videos do not repeat.

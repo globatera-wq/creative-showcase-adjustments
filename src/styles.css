@@ -498,6 +498,28 @@
 
 
   /* ---------- BASTIDORES ---------- */
+  .bastidores-grid {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--s-3);
+  }
+  .bastidores-item { min-width: 0; margin: 0; }
+  .bastidores-photo {
+    display: block; width: 100%; height: auto; aspect-ratio: 4 / 3;
+    padding: 0; overflow: hidden; border-radius: 0; background: var(--surface);
+  }
+  .bastidores-photo img { width: 100%; height: 100%; object-fit: cover; transition: transform 0.4s var(--ease); }
+  .bastidores-photo:hover img { transform: scale(1.03); }
+  .bastidores-photo:focus-visible { outline: 2px solid var(--cream); outline-offset: 4px; }
+  .bastidores-item figcaption { color: var(--muted); font-size: 12px; line-height: 1.5; margin-top: 10px; letter-spacing: 0; }
+  .bastidores-video { grid-row: span 2; display: flex; flex-direction: column; }
+  .bastidores-video video { width: 100%; flex: 1; min-height: 0; object-fit: contain; background: var(--black); }
+  @media (max-width: 980px) { .bastidores-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+  @media (max-width: 640px) {
+    .bastidores-grid { grid-template-columns: 1fr; }
+    .bastidores-video { grid-row: auto; }
+    .bastidores-video video { flex: none; aspect-ratio: 9 / 16; max-height: 620px; }
+  }
   .parallax-gallery {
     position: relative;
     height: 560px;
