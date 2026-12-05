@@ -50,4 +50,5 @@
 
 ## Videoclipes — fotos do Zé (2026-12-04)
 - [x] Primeira foto recebida e guardada como `videoclipe-ze-01.png.asset.json` (homem de barba, óculos e fones tocando violão no estúdio, em cor); sem cópia exata entre os 53 arquivos já guardados. Página Videoclipes mantida inalterada.
-- [ ] Aguardar as demais fotos e o ok da cliente para montar a página.
+- [x] Demais fotos e ok recebidos; seção montada e conferida no computador e no celular, sem repetições.
+- [x] Ok recebido: seção VideoClipes montada conforme o modelo, com texto literal e seis fotos iguais em 3 fileiras de 2 (baixista, baterista, cantora, violonista, quarteto e cantor); projeto e vídeo de Paulo Gusmão preservados.

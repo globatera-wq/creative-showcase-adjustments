@@ -51,6 +51,12 @@ import liveZelia05 from "@/assets/live-show-zelia-05.png.asset.json";
 import vid1 from "@/assets/vid1.mp4.asset.json";
 import vid2 from "@/assets/vid2.mp4.asset.json";
 import vid3 from "@/assets/vid3.mp4.asset.json";
+import clipeZe from "@/assets/videoclipe-ze-01.png.asset.json";
+import clipeCapuano01 from "@/assets/videoclipe-capuano-01.png.asset.json";
+import clipeCapuano02 from "@/assets/videoclipe-capuano-02.png.asset.json";
+import clipeCapuano04 from "@/assets/videoclipe-capuano-04.png.asset.json";
+import clipeCapuano05 from "@/assets/videoclipe-capuano-05.png.asset.json";
+import clipeCapuano06 from "@/assets/videoclipe-capuano-06.png.asset.json";
 
 export const Route = createFileRoute("/")({
   head: () => ({
@@ -488,7 +494,7 @@ function Index() {
               ))}
             </div>
 
-            <div className="block-label reveal" id="videoclipes">
+            <div className="block-label reveal">
               <h3>Videoclipes</h3>
               <p>Captação, montagem, edição e finalização audiovisual de videoclipes.</p>
             </div>
@@ -636,6 +642,33 @@ function Index() {
 
 
         {/* PROCESSO */}
+
+        <section className="section studio-clips" id="videoclipes" aria-labelledby="studio-clips-title">
+          <div className="wrap">
+            <div className="studio-clips-content reveal">
+              <h2 id="studio-clips-title">VideoClipes</h2>
+              <p>
+                Trabalhos realizados como freelancer para estúdio
+                <br />
+                <strong>- Capitação e Organização dos Arquivos</strong>
+              </p>
+              <div className="studio-clips-grid">
+                {[
+                  { src: clipeCapuano06.url, alt: "Baixista tocando no estúdio" },
+                  { src: clipeCapuano05.url, alt: "Baterista tocando no estúdio" },
+                  { src: clipeCapuano04.url, alt: "Cantora ao microfone no estúdio" },
+                  { src: clipeZe.url, alt: "Violonista tocando no estúdio" },
+                  { src: clipeCapuano02.url, alt: "Quarteto de cordas no estúdio" },
+                  { src: clipeCapuano01.url, alt: "José Capuano cantando ao microfone" },
+                ].map((photo) => (
+                  <div className="studio-clips-photo" key={photo.src}>
+                    <img src={photo.src} alt={photo.alt} loading="lazy" />
+                  </div>
+                ))}
+              </div>
+            </div>
+          </div>
+        </section>
 
         <section className="section tight panel" id="processo">
           <div className="wrap">

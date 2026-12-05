@@ -8,3 +8,5 @@
 > Commits you push to the connected branch sync back to Lovable and show up in
 > the editor, so keep the branch in a working state.
 <!-- LOVABLE:END -->
+
+- Keep the studio-freelance Videoclipes gallery separate from the Paulo Gusmão project, with the menu anchor on the gallery, so additions preserve the existing artist project and video.
