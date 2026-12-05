@@ -150,7 +150,7 @@ const pauloFone = { src: paulo03.url, cap: "Paulo Gusmão ao violão, de fone e 
 const areas = [
   {
     title: "Edição",
-    text: "Montagem, ritmo e narrativa em pós-produção — cortes precisos e storytelling visual.",
+    text: "Montagem, ritmo e narrativa em pós-produção, com cortes precisos e storytelling visual.",
     icon: (
       <svg viewBox="0 0 24 24">
         <circle cx="6" cy="6" r="2.4" />
@@ -212,7 +212,7 @@ const areas = [
   },
   {
     title: "Live Editing",
-    text: "Edição ao vivo / corte ao vivo em mesa de transmissão — cobertura dinâmica de eventos com transições em tempo real.",
+    text: "Edição ao vivo / corte ao vivo em mesa de transmissão, com cobertura dinâmica de eventos e transições em tempo real.",
     icon: (
       <svg viewBox="0 0 24 24">
         <path d="M4 18V9M9 18V5M14 18v-7M19 18v-4" />
@@ -356,7 +356,7 @@ function Index() {
                 <h2 className="section-title">Áreas de atuação</h2>
               </div>
               <p className="lede">
-                Do planejamento à entrega final — cada etapa conduzida com organização, sensibilidade visual e domínio
+                Do planejamento à entrega final, cada etapa conduzida com organização, sensibilidade visual e domínio
                 técnico.
               </p>
             </div>
@@ -381,7 +381,7 @@ function Index() {
                 <h2 className="section-title">Bastidores</h2>
               </div>
               <p className="lede">
-                Um recorte do dia a dia em campo — de salas de concerto a estúdios, sempre de olho no enquadramento
+                Um recorte do dia a dia em campo, de salas de concerto a estúdios, sempre de olho no enquadramento
                 certo.
               </p>
             </div>
@@ -526,7 +526,7 @@ function Index() {
                   controls
                   playsInline
                   preload="none"
-                  aria-label="Videoclipe vertical — Paulo Gusmão"
+                  aria-label="Videoclipe vertical de Paulo Gusmão"
                   style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
                 />
               </div>
@@ -546,20 +546,20 @@ function Index() {
                 <h2 className="section-title">Edição</h2>
               </div>
               <p className="lede">
-                Montagem e finalização — do material bruto ao corte final, com identidade visual e ritmo narrativo.
+                Montagem e finalização, do material bruto ao corte final, com identidade visual e ritmo narrativo.
               </p>
             </div>
             <div className="ed-collage reveal">
               {[
-                ["ed-a", "Legenda", edNova01.url],
-                ["ed-b", "Legenda", edNova04.url],
-                ["ed-c", "Legenda", edNova02.url],
-                ["ed-d", "Legenda", ed04.url],
-                ["ed-e", "Legenda", edNova03.url],
+                ["ed-a", "Montagem audiovisual e construção da narrativa", edNova01.url],
+                ["ed-b", "Correção de cor e tratamento de imagem", edNova04.url],
+                ["ed-c", "Seleção de cenas e organização da montagem", edNova02.url],
+                ["ed-d", "Revisão de imagem e refinamento do corte", ed04.url],
+                ["ed-e", "Edição de performance musical e continuidade", edNova03.url],
               ].map(([cls, cap, src]) => (
                 <figure className={`ed-item ${cls}`} key={cls}>
                   <div className="ed-frame">
-                    <img src={src} alt="Bastidores de edição" loading="lazy" />
+                    <img src={src} alt={cap} loading="lazy" />
                   </div>
                   <figcaption>{cap}</figcaption>
                 </figure>
@@ -577,7 +577,7 @@ function Index() {
                 <h2 className="section-title">Live &amp; Show</h2>
               </div>
               <p className="lede">
-                Cobertura ao vivo de shows, concertos e apresentações — captação e direção de imagem em tempo real, com
+                Cobertura ao vivo de shows, concertos e apresentações, com captação e direção de imagem em tempo real e
                 precisão técnica sob pressão de palco.
               </p>
             </div>
@@ -625,7 +625,7 @@ function Index() {
               <p>
                 Trabalhos realizados como freelancer para estúdio
                 <br />
-                <strong>- Capitação e Organização dos Arquivos</strong>
+                <strong>Capitação e Organização dos Arquivos</strong>
               </p>
               <div className="studio-clips-grid">
                 {[

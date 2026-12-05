@@ -1,3 +1,9 @@
+## Novos bastidores, legendas e HTML (2026-12-05)
+- [x] Conferir novos envios e incluir apenas fotos e vídeos distintos nos bastidores; vídeo de Paulo não repetido, selfie semelhante descartada e ângulos antigos substituídos.
+- [x] Escrever legendas descritivas sob as cinco fotos de Edição, preservando a distribuição.
+- [x] Retirar os travessões dos textos do site, conforme o novo pedido.
+- [x] Entregar novo HTML único com mídias embutidas: 45 imagens carregadas, três vídeos reproduzidos até o fim, menus e ampliação conferidos sem internet; computador e celular sem transbordamento.
+
 ## Bastidores e HTML final (2026-12-05)
 - [x] Mesclar as seis fotos recebidas e o vídeo completo com registros variados, sem clones repetidos.
 - [x] Conferir fotos, reprodução do vídeo, ampliação e distribuição no computador e no celular; remover também dois registros antigos muito semelhantes.
