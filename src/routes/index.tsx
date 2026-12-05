@@ -34,7 +34,8 @@ import paulo03 from "@/assets/paulo03.jpg.asset.json";
 import pgPartitura from "@/assets/paulo-gusmao-partitura.png.asset.json";
 import pgFone from "@/assets/paulo-gusmao-fone-violao.png.asset.json";
 import pgEstudio from "@/assets/paulo-gusmao-violao-estudio.png.asset.json";
-import pauloVertical from "@/assets/paulo-vertical.jpg.asset.json";
+import pauloCapa from "@/assets/paulo-gusmao-capa.jpg.asset.json";
+import pauloVideo from "@/assets/paulo-gusmao-videoclipe.mp4.asset.json";
 import vid0 from "@/assets/vid0.mp4.asset.json";
 import liveBadi01 from "@/assets/live-show-badi-01.png.asset.json";
 import liveBadi02 from "@/assets/live-show-badi-02.png.asset.json";
@@ -538,10 +539,13 @@ function Index() {
                 </div>
               </div>
               <div className="videoclipe-video">
-                <img
-                  src={pauloVertical.url}
-                  alt="Videoclipe vertical — Paulo Gusmão"
-                  loading="lazy"
+                <video
+                  src={pauloVideo.url}
+                  poster={pauloCapa.url}
+                  controls
+                  playsInline
+                  preload="none"
+                  aria-label="Videoclipe vertical — Paulo Gusmão"
                   style={{ position: "absolute", inset: 0, width: "100%", height: "100%", objectFit: "cover" }}
                 />
               </div>

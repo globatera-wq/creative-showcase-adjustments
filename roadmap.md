@@ -19,7 +19,7 @@
 - [x] Bloco "Videoclipes — Paulo Gusmão" dentro de Projetos: divisor, texto à esquerda, grade 2x2 (3 fotos + 1 quadro pendente) e painel vertical à direita.
 - [x] Live & Show com 4 fotos em grade 2x2 e legendas novas.
 - [x] Nome "Gabriela Machado" em caixa alta baixa, como na referência aprovada.
-- [ ] Embeder o vídeo vertical (video-gusmao.mp4) e tirar a nota "arquivo separado" quando o arquivo for enviado.
+- [x] Embeder o vídeo vertical (video-gusmao.mp4) e tirar a nota "arquivo separado" quando o arquivo for enviado.
 - [ ] Trocar o quadro tracejado pela foto "mão com partitura" quando a foto for enviada.
 
 ## Live & Show — novo formato (2026-11-02)
@@ -44,8 +44,8 @@
 - [x] Foto Paulo de fone com violão (paulo-gusmao-fone-violao), versão melhor da atual paulo03.
 - [x] Foto Paulo colorida tocando violão no estúdio (paulo-gusmao-violao-estudio).
 - [x] Grade 2x2 igual ao modelo: perfil ao teclado, partitura, fone com violão, colorida no estúdio; painel vertical com o perfil na janela.
-- [ ] Vídeo do Paulo Gusmão ainda não enviado.
-- [ ] Painel vertical: falta a foto do Paulo de perfil na janela (hoje mostra a flautista).
+- [x] Vídeo do Paulo Gusmão no painel vertical, com o rosto dele (perfil na janela) como capa.
+- [x] Painel vertical agora é o vídeo, capa com o perfil do Paulo na janela.
 - [x] Foto colorida do Paulo Gusmão (a mesma já guardada como paulo-gusmao-violao-estudio) agora aparece em cor no quadro inferior direito; as outras 3 continuam em preto e branco.
 
 ## Videoclipes — fotos do Zé (2026-12-04)
