@@ -73,7 +73,7 @@ const softwares: { name: string; logo?: string; initials?: string; mono?: string
   { name: "River", initials: "R", mono: "soft-mono-river" },
 ];
 // Links provisórios: trocar pelos perfis reais da Gabi.
-const LINKEDIN_URL = "https://www.linkedin.com/";
+const LINKEDIN_URL = "https://www.linkedin.com/in/gabriella-oliveira-a8436284/";
 const YOUTUBE_URL = "https://www.youtube.com/";
 
 export const Route = createFileRoute("/")({
