@@ -1717,3 +1717,9 @@
 .ed-b .ed-frame{aspect-ratio:1.9/1}
 .ed-e .ed-frame{aspect-ratio:1.8/1}
 @media (max-width:768px){.ed-collage{grid-template-columns:1fr;row-gap:24px}.ed-a,.ed-b,.ed-c,.ed-d,.ed-e{grid-column:1;grid-row:auto}}
+
+.foot-social {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+}

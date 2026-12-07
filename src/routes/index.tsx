@@ -1,3 +1,4 @@
+import { Instagram, Linkedin, Youtube } from "lucide-react";
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useState } from "react";
 import { Button } from "@/components/ui/button";
@@ -71,6 +72,10 @@ const softwares: { name: string; logo?: string; initials?: string; mono?: string
   { name: "Pollo.ai", initials: "P", mono: "soft-mono-pollo" },
   { name: "River", initials: "R", mono: "soft-mono-river" },
 ];
+// Links provisórios: trocar pelos perfis reais da Gabi.
+const LINKEDIN_URL = "https://www.linkedin.com/";
+const YOUTUBE_URL = "https://www.youtube.com/";
+
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -799,8 +804,18 @@ function Index() {
                 href="https://www.instagram.com/oliveirgabis?igsh=MXNiN2UyaHNueTVmeg=="
                 target="_blank"
                 rel="noopener"
+                className="foot-social"
               >
+                <Instagram size={18} aria-hidden="true" />
                 Instagram
+              </a>
+              <a href={LINKEDIN_URL} target="_blank" rel="noopener" className="foot-social">
+                <Linkedin size={18} aria-hidden="true" />
+                LinkedIn
+              </a>
+              <a href={YOUTUBE_URL} target="_blank" rel="noopener" className="foot-social">
+                <Youtube size={18} aria-hidden="true" />
+                YouTube
               </a>
               <a href="https://wa.me/5511950224971" target="_blank" rel="noopener">
                 WhatsApp
