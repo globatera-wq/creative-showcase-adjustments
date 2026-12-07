@@ -60,6 +60,17 @@ import clipeCapuano04 from "@/assets/videoclipe-capuano-04.png.asset.json";
 import clipeCapuano05 from "@/assets/videoclipe-capuano-05.png.asset.json";
 import clipeCapuano06 from "@/assets/videoclipe-capuano-06.png.asset.json";
 
+import softPhotoshop from "@/assets/software-photoshop.png.asset.json";
+import softDavinci from "@/assets/software-davinci.png.asset.json";
+import softCanva from "@/assets/software-canva.png.asset.json";
+
+const softwares: { name: string; logo?: string; initials?: string; mono?: string }[] = [
+  { name: "Photoshop", logo: softPhotoshop.url },
+  { name: "DaVinci Resolve", logo: softDavinci.url },
+  { name: "Canva", logo: softCanva.url },
+  { name: "Pollo.ai", initials: "P", mono: "soft-mono-pollo" },
+  { name: "River", initials: "R", mono: "soft-mono-river" },
+];
 export const Route = createFileRoute("/")({
   head: () => ({
     meta: [
@@ -688,10 +699,14 @@ function Index() {
                 Softwares
               </h2>
               <div className="soft-row">
-                {["Photoshop", "DaVinci Resolve", "Canva", "Pollo.ai", "River"].map((s) => (
-                  <div className="soft-card" key={s}>
-                    <span className="dot" />
-                    {s}
+                {softwares.map((s) => (
+                  <div className="soft-card" key={s.name}>
+                    {s.logo ? (
+                      <img className="soft-logo" src={s.logo} alt={`Logotipo ${s.name}`} loading="lazy" width={44} height={44} />
+                    ) : (
+                      <span className={`soft-logo soft-mono ${s.mono}`} aria-hidden="true">{s.initials}</span>
+                    )}
+                    {s.name}
                   </div>
                 ))}
               </div>
