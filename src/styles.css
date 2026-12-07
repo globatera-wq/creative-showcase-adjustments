@@ -93,10 +93,12 @@
 
 @layer components {
   .wrap {
-    max-width: 1240px;
+    max-width: 1400px;
     margin: 0 auto;
-    padding: 0 var(--s-5);
+    padding: 0 40px;
   }
+  .wrap > * { min-width: 0; }
+  @media (max-width: 640px) { .wrap { padding: 0 20px; } }
   .eyebrow {
     font-weight: 600;
     font-size: 10.5px;
@@ -1038,7 +1040,7 @@
   }
   .live-mosaic {
     flex: 1;
-    max-width: 920px;
+    max-width: none;
     display: grid;
     grid-template-columns: repeat(2, 1fr);
     gap: 6px;
